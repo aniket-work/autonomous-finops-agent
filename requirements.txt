@@ -1,0 +1,5 @@
+rich
+matplotlib
+pandas
+pillow
+requests
